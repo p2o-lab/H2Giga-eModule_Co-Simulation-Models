@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Bitte referenzieren Sie die Nutzung dieser Software wie folgt:"
+authors:
+- family-names: "Grosse"
+  given-names: "Michael"
+  orcid: "https://orcid.org/0009-0009-9864-8924"
+- family-names: "Viedt"
+  given-names: "Isabell"
+  orcid: "https://orcid.org/0000-0002-5814-5128"
+- family-names: "Urbas"
+  given-names: "Leon"
+  orcid: "https://orcid.org/0000-0001-5165-4459"
+title: "H2-Giga eModule: Verhaltensmodelle und Simulationsexperimente"
+version: 1.0.0
+doi: tbd
+date-released: 2025-12-31
+url: "https://github.com/p2o-lab/H2Giga-eModule_Co-Simulation-Models"
