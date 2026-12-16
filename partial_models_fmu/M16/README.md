@@ -4,6 +4,10 @@ This folder collects the implemented Functional-Mock-Up-Units (FMUs) of PEA M16 
 ## Main Model Interfaces
 Model: `M16_EL40_ac.fmu`
 
+### Model purpose
+This FMU calculates the dynamic system output streams, minimal Service-Logic implementation and Standard-Integration-Profile (SIP) variables of an Alkaline Membrane Electrolyzer System containing, a Stack-Unit, two gas separation vessels, a pump, a heat exchanger with fan cooling and connecting pipes. 
+The FMU must be connected to fresh water inlet stream vector (defined in the main input section), a productionRate-Setpoint from 0-100, a ControlOp Command of the Service Electrolyze (e.g. 4 for Command start), and an Emergency Stop Signal for successful operation.
+
 ### Main Inputs
 
 | Name | Description | Dimension / Type | Constraints |
