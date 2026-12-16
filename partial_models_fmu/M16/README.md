@@ -2,7 +2,7 @@
 This folder collects the implemented Functional-Mock-Up-Units (FMUs) of PEA M16 in the P2O-Lab. 
 
 ## Main Model Interfaces
-Model: `M16_EL40_ac`
+Model: `M16_EL40_ac.fmu`
 
 ### Main Inputs
 
