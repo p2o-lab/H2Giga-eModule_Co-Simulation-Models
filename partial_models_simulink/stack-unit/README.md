@@ -9,11 +9,11 @@ Other model inputs are the production rate setpoint of the stack-unit, from [*0-
 
 ## Proton Exchange Membrane Electrolysis Stack-Units
 The PEMEL can be operated with liquid inlet stream in both channels or only in the anode channel. Therefore there are two submodels, *pemel_su_1in* and *pemel_su_2in*, with different model inputs. 
-The *pemel_su_1in* submodel has a single stream inlet for the liquid inlet to the anode channel. Other model inputs are the production rate setpoint of the stack-unit, from [*0-100 %*], a boolean Power State input (true = Power On, false = Power Off), and the ambient temperature in [K]. Additionally, there is an input for the cathode outlet pressure, to calculate the gas outlet flowrate on the cathode side. 
+The *pemel_su_1in* submodel has a single stream inlet for the liquid inlet to the anode channel. Other model inputs are the production rate setpoint of the stack-unit, from [*0-100 %*], a boolean Emergency Stop input (true = Emergency Stop Triggered, false = Emergency Stop Off), and the ambient temperature in [K]. Additionally, there is an input for the cathode outlet pressure, to calculate the gas outlet flowrate on the cathode side. 
 The *pemel_su_2in* submodel has two stream inlets for seperated liquid inlets to the anode and cathode channel. Other model inputs are the production rate setpoint of the stack-unit, from [*0-100 %*], a boolean Power State input (true = Power On, false = Power Off), and the ambient temperature in [K].
 
 ## Anion Exchange Membrane Electrolysis Stack-Units
-The AEMEL is only operated with the liquid inlet stream at the anode channel. Therefor, the functionality and interface is identical to the *pemel_su_1in* submodel. 
+The AEMEL is only operated with the liquid inlet stream at the anode channel. Therefore, the functionality and interface is identical to the *pemel_su_1in* submodel. 
 
 ## References
 [Lange et al., 2024]    Lange, H., Klose, A., Beisswenger, L., Erdmann, D., & Urbas, L. (2024). Modularization approach for large-scale electrolysis systems: A review. Sustainable Energy & Fuels, 8(6), 1208–1224. https://doi.org/10.1039/D3SE01588B
